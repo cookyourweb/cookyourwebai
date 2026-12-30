@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Internal notes live in a private repository
+CLAUDE.md
+docs/estado.md
+WEBHOOK_BAJA_INSTRUCCIONES.md
